@@ -1,0 +1,1 @@
+Description of the firmware's file system hierarchy

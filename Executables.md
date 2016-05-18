@@ -16,4 +16,4 @@
 
 8. [kits.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Ckits.exe) - List file kits in the system.
 
-    
+9. [kitcrc.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Ckitcrc.exe)

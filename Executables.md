@@ -23,3 +23,5 @@
 11. [nuc.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cnuc.exe) - Executes Non Uniform Correction
 
 12. [palette.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cpalette.exe) - Change the current color palette (options).
+
+13. progressapp.exe - Shows a progress bar on the display.

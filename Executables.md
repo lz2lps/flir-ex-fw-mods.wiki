@@ -10,6 +10,6 @@
 
 5. [freeze.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cfreeze.exe) - Freezes the display.
 
-6. [ftest.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cftest.exe) - Tool for image files and .seq fil manupulation?
+6. [ftest.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cftest.exe) - Tool for image and .seq fil es manupulation?
 
     

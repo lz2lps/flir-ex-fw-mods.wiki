@@ -12,4 +12,6 @@
 
 6. [ftest.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cftest.exe) - Tool for image and .seq fil es manupulation?
 
+7. [gethwtype.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cgethwtype.exe) - Identifies FLIR hardware that this utility runs on.
+
     

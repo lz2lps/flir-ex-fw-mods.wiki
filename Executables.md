@@ -6,4 +6,6 @@
 
 3. [dbtest.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cdbtest.exe)
 
+4. defaultusr.exe - Register a default user.
+
     

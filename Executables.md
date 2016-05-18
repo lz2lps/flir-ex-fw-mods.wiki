@@ -4,4 +4,6 @@
 
 2. [chargeapp.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cchargeapp.exe) - Shows the charging icon on the display of the camera. Outputs power info in the FLIR Command Line Interpreter console.
 
+3. [dbtest.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cdbtest.exe)
+
     

@@ -18,7 +18,7 @@
 
 9. [kitcrc.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Ckitcrc.exe)
 
-10. [level.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Clevel.exe) - Gets/Sets the current **level** of the infrared image. “Level” is the mid-point of that span. “Span” refers to the difference between the high and low temperature settings on an infrared image.
+10. [level.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Clevel.exe) - Gets/Sets the current **level** of the infrared image. “Span” refers to the difference between the high and low temperature settings on an infrared image. “Level” is the mid-point of that span.
 
 11. [nuc.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cnuc.exe) - Executes Non Uniform Correction
 

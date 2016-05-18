@@ -1,11 +1,13 @@
 /FlashBFS/system/
 
-1. [bt.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cbt.exe) - Sends button keys to the camera from the FLIR Command Line Interpreter console. Simulates pressing different hardware buttons.
+1. [bt.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cbt.exe) - Sends button keys to the camera .Simulates pressing different hardware buttons.
 
-2. [chargeapp.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cchargeapp.exe) - Shows the charging icon on the display of the camera. Outputs power info in the FLIR Command Line Interpreter console.
+2. [chargeapp.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cchargeapp.exe) - Shows the charging icon on the display of the camera. Outputs power info in the console.
 
 3. [dbtest.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cdbtest.exe)
 
 4. defaultusr.exe - Register a default user.
+
+5. [freeze.exe](https://github.com/lz2lps/flir-ex-fw-mods/wiki/FlashBFS%5Csystem%5Cfreeze.exe) - Freezes the display.
 
     
